@@ -1,0 +1,14 @@
+targets:
+  - host: github.com
+    ports: [22, 443]
+    url: https://github.com
+    tls: true
+
+  - host: www.rtu.lv
+    ports: [443]
+    url: https://www.rtu.lv
+    tls: true
+    tls_warn_days: 30
+
+  - host: 1.1.1.1
+    ports: [53]
